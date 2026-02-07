@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Аудиогид по США</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f5f5f5;
+      color: #222;
+    }
+    header {
+      background: #0b3c5d;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      font-size: 24px;
+      font-weight: bold;
+    }
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 15px;
+    }
+    .place {
+      background: white;
+      border-radius: 12px;
+      padding: 15px;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .place-header {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+    .place-header img {
+      width: 90px;
+      height: 90px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+    .place-header h2 {
+      margin: 0;
+      font-size: 20px;
+    }
+    .short-desc {
+      margin-top: 10px;
+      font-size: 14px;
+    }
+    details {
+      margin-top: 10px;
+      font-size: 14px;
+    }
+    summary {
+      cursor: pointer;
+      color: #0b3c5d;
+      font-weight: bold;
+      margin-bottom: 8px;
+    }
+    audio {
+      width: 100%;
+      margin-top: 15px;
+    }
+  </style>
+</head>
+<body>
+
+<header>🎧 Аудиогид по США</header>
+
+<div class="container">
+
+  <!-- Таймс-сквер -->
+  <div class="place">
+    <div class="place-header">
+      <img src="times_square.jpg" alt="Таймс-сквер">
+      <h2>Таймс-сквер</h2>
+    </div>
+
+    <p class="short-desc">Главный перекресток и символ Нью-Йорка с огромными экранами.</p>
+
+    <details>
+      <summary>Развернуть</summary>
+      <p>• Каждый год 31 декабря здесь проходит знаменитое падение хрустального шара.</p>
+      <p>• Раньше Таймс-сквер считался опасным районом, а сегодня это один из самых популярных туристических центров мира.</p>
+    </details>
+
+    <audio controls>
+      <source src="times_square_audio.mp3" type="audio/mpeg">
+      Ваш браузер не поддерживает аудио.
+    </audio>
+  </div>
+
+  <!-- Статуя Свободы -->
+  <div class="place">
+    <div class="place-header">
+      <img src="statue_of_liberty.jpg" alt="Статуя Свободы">
+      <h2>Статуя Свободы</h2>
+    </div>
+
+    <p class="short-desc">Одна из самых известных статуй в мире, символ свободы и США.</p>
+
+    <details>
+      <summary>Развернуть</summary>
+      <p>• Каркас статуи был спроектирован Гюставом Эйфелем — создателем Эйфелевой башни.</p>
+      <p>• В короне статуи 25 окон, символизирующих природные богатства Земли.</p>
+    </details>
+
+    <audio controls>
+      <source src="statue_audio.mp3" type="audio/mpeg">
+      Ваш браузер не поддерживает аудио.
+    </audio>
+  </div>
+
+</div>
+
+</body>
+</html>
